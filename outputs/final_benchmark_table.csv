@@ -1,0 +1,5 @@
+Model,HL,OL,Epochs,Precision,Recall,F1,ROC-AUC,Time(sec),No. of trainable params,Test Accuracy,Test Loss
+Basic CNN,ReLU,Sigmoid,15,0.6222,0.4667,0.5333,0.6089,34.09,3304769,0.5917,0.7574
+MobileNetV2,ReLU,Sigmoid,15,0.8529,0.4833,0.617,0.7797,47.27,164097,0.7,0.7286
+DenseNet121,ReLU,Sigmoid,15,0.75,0.55,0.6346,0.7822,68.37,131329,0.6833,0.5816
+Hybrid CNN,ReLU,Sigmoid,15,0.6136,0.45,0.5192,0.6153,35.09,95649,0.5833,0.6792
